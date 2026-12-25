@@ -220,6 +220,7 @@ with tab_tutor:
             if mp3_path and Path(mp3_path).exists():
                 st.audio(Path(mp3_path).read_bytes(), format="audio/mp3", autoplay=True)
         st.rerun()
+def render_game():
+    html = HTML_TEMPLATE.replace("__HERO__", HERO_URI).replace("__TUNE__", TUNE_URI).replace("__WARN__", WARN_URI)
+    components.html(html, height=460)
 
-with tab_game:
-    game.render_game()
