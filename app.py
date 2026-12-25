@@ -24,7 +24,7 @@ else:
             import streamlit as _st
             _st.warning("game.py not found in repository root.")
     game = _DummyGame()
-
+SUPPORT_URL = ""
 
 
 st.set_page_config(page_title="Ũĩ Mũseũvye — Kĩkamba & English AI Tutor", page_icon="🇰🇪", layout="wide")
