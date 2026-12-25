@@ -10,8 +10,10 @@ from engine import (
     authenticate_user,
     process_voice_message,
 )
-import game
-importlib.reload(game)
+import importlib.util
+_spec = importlib.util.spec_from_file_location("game", Path(__file__).parent / "game.py")
+game = importlib.util.module_from_spec(_spec)
+_spec.loader.exec_module(game)
 
 SUPPORT_URL = ""
 
