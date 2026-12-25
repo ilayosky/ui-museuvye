@@ -32,7 +32,7 @@ st.set_page_config(page_title="Ũĩ Mũseũvye — Kĩkamba & English AI Tutor",
 UI_TEXT = {
     "Kĩkamba": {
         "subtitle": "Ũĩ nĩ Mũtae — Mũmanyĩsya wa Kĩkamba na Kĩsũngũ",
-        "login_tab": "Ingĩla (Login)",
+        "login_tab": "Lika (Login)",
         "reg_tab": "Ĩyandĩkĩthye (Register)",
         "guest_btn": "▶ Endeea ta Mũeni (Demo)",
         "tutor_tab": "🤖 Kĩvanza kya Kũmanyĩsya (AI Tutor)",
