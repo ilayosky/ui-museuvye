@@ -10,12 +10,13 @@ from engine import (
     authenticate_user,
     process_voice_message,
 )
-import importlib.util
+import importlib.util, importlib.machinery
 _g_file = next((p for p in Path(__file__).parent.iterdir() if p.is_file() and "game" in p.name.lower()), None)
 if _g_file:
-    _spec = importlib.util.spec_from_file_location("game", _g_file)
+    _loader = importlib.machinery.SourceFileLoader("game", str(_g_file))
+    _spec = importlib.util.spec_from_loader("game", _loader)
     game = importlib.util.module_from_spec(_spec)
-    _spec.loader.exec_module(game)
+    _loader.exec_module(game)
 else:
     class _DummyGame:
         @staticmethod
