@@ -31,18 +31,18 @@ st.set_page_config(page_title="Ũĩ Mũseũvye — Kĩkamba & English AI Tutor",
 
 UI_TEXT = {
     "Kĩkamba": {
-        "subtitle": "Ũĩ nĩ Mũtae — Mũmanyĩsya wa Kĩkamba na Kĩsũngũ",
+        "subtitle": "Mũĩ nĩ Mũtae — Mũmanyĩsya wa Kĩkamba na Kĩsũngũ",
         "login_tab": "Lika (Login)",
-        "reg_tab": "Ĩyandĩkĩthye (Register)",
+        "reg_tab": "Ĩyĩandĩkĩthye (Register)",
         "guest_btn": "▶ Endeea ta Mũeni (Demo)",
-        "tutor_tab": "🤖 Kĩvanza kya Kũmanyĩsya (AI Tutor)",
+        "tutor_tab": "🤖 Kĩwanza kya Kwĩmanyĩsya (AI Tutor)",
         "game_tab": "🎮 Ĩthaũ ya Kĩĩma (Kĩkamba Game)",
-        "lesson_lbl": "Sũva Ĩsomo (Choose Lesson)",
-        "voice_spd": "Ũtũlũ wa Wasya (Voice Speed)",
+        "lesson_lbl": "Nyuva Ĩsomo (Choose Lesson)",
+        "voice_spd": "Ũtũlu wa Wasya (Voice Speed)",
         "voice_gen": "Wasya wa Mũmanyĩsya",
-        "clear_btn": "Tharia Ũhoro Wakwa",
+        "clear_btn": "Vuta wĩa  Wakwa",
         "vowel_hint": "⌨️ Tũmĩa ndemwa ii sya Kĩkamba (ĩ, ũ):",
-        "chat_placeholder": "Andĩka ĩkũlyo yaku vaa kana ũtũmĩe makolofoni...",
+        "chat_placeholder": "Andĩka ĩkũlyo yaku vaa kana ũtũmĩe kameme/makolovoni...",
     },
     "English": {
         "subtitle": "Wisdom is Counseled — Kĩkamba & English AI Tutor",
@@ -61,16 +61,16 @@ UI_TEXT = {
 }
 
 LESSONS = [
-    "1. Ndetembo (Kĩkamba Vowels: a, e, i, ĩ, o, u, ũ)",
+    "1. Ndetemo (Kĩkamba Vowels: a, e, i, ĩ, o, u, ũ)",
     "2. Ngethi sya Kĩla Mũthenya (Daily Greetings: Mũuo, Wĩ mũseo)",
     "3. Mũsyĩ na Andũ (Family & Relatives)",
     "4. Motalo (Numbers 1–100)",
     "5. Kĩoko, Mũthenya na Ũtukũ (Time & Days)",
     "6. Malĩu na Kĩw'ũ (Food, Water & Hospitality)",
-    "7. Thoko na Kũthooa (Market & Buying)",
-    "8. Nthimo sya Akamba (Kĩkamba Proverbs & Wisdom)",
+    "7. Ndũnyũ na Kũthooa (Market & Buying)",
+    "8. Nthimo sya Kĩkamba (Kĩkamba Proverbs & Wisdom)",
     "9. Kwĩmanyĩsya Kĩsũngũ: Sivitalĩ (Elder English: Hospital & Clinic)",
-    "10. Kwĩmanyĩsya Kĩsũngũ: M-Pesa na Bengi (Elder English: Mobile Money & Bank)",
+    "10. Kwĩmanyĩsya Kĩsũngũ: M-Pesa na Vengi (Elder English: Mobile Money & Bank)",
     "11. Kwĩmanyĩsya Kĩsũngũ: Kyalo na Nzĩa (Elder English: Travel & Directions)",
     "12. Kũneena na Mũmanyĩsya (Free Kĩkamba / English Conversation)",
 ]
