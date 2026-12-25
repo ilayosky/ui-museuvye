@@ -11,11 +11,20 @@ from engine import (
     process_voice_message,
 )
 import importlib.util
-_spec = importlib.util.spec_from_file_location("game", Path(__file__).parent / "game.py")
-game = importlib.util.module_from_spec(_spec)
-_spec.loader.exec_module(game)
+_g_file = next((p for p in Path(__file__).parent.iterdir() if p.is_file() and "game" in p.name.lower()), None)
+if _g_file:
+    _spec = importlib.util.spec_from_file_location("game", _g_file)
+    game = importlib.util.module_from_spec(_spec)
+    _spec.loader.exec_module(game)
+else:
+    class _DummyGame:
+        @staticmethod
+        def render_game():
+            import streamlit as _st
+            _st.warning("game.py not found in repository root.")
+    game = _DummyGame()
 
-SUPPORT_URL = ""
+
 
 st.set_page_config(page_title="Ũĩ Mũseũvye — Kĩkamba & English AI Tutor", page_icon="🇰🇪", layout="wide")
 
